@@ -1,0 +1,4 @@
+* Steal kappa's filters idea (but make it an optional add-on)
+* Steal kappa's ping idea (but make it an optional add-on)
+* Store list of feeds in a database
+* Store entire config in a database
