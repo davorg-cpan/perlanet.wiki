@@ -1,4 +1,5 @@
 * Steal kappa's filters idea (but make it an optional add-on)
 * Steal kappa's ping idea (but make it an optional add-on)
-* Store list of feeds in a database
-* Store entire config in a database
+* Store list of feeds in a database [nwe.pm's patches make this easier]
+* Store entire config in a database [nwe.pm's patches make this easier]
+* Look at HTML::Laundry to replace HTML::Tidy and HTML::Scrubber
