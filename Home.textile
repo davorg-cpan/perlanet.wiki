@@ -6,4 +6,4 @@ The emphasis on Perlanet is firmly on simplicity. It reads web feeds, merges the
 
 h2. Download
 
-The latest version of Perlanet can now be downloaded from "CPAN".http://search.cpan.org/dist/Perlanet/.
+The latest version of Perlanet can now be downloaded from "CPAN":http://search.cpan.org/dist/Perlanet/.
